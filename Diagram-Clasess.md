@@ -4,3 +4,5 @@
 
 ![Presenter](https://github.com/Nets95/LaboratoryTests-/blob/master/LabTestResults.Presenter.png)
 
+![Model](https://github.com/Nets95/LaboratoryTests-/blob/master/LabTestResult.Model.png)
+
