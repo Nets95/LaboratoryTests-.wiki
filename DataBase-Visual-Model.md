@@ -1,1 +1,1 @@
-![DataBase Visual Model ](file:///C:/Users/John/Desktop/DatabaseVisualModel.png)
+![View Model](file:///C:/Users/John/Desktop/DatabaseVisualModel.png)![DataBase Visual Model ](file:///C:/Users/John/Desktop/DatabaseVisualModel.png)
