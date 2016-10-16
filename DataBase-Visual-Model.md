@@ -1,1 +1,1 @@
-![Data Base View Model](file:///C:/Users/John/Desktop/DatabaseVisualModel.png)
+![DataBase Visual Model](https://github.com/Nets95/LaboratoryTests-/blob/master/DatabaseVisualModel.png)
