@@ -9,7 +9,7 @@
 * Final project works properly;
 * Due to lack of time were some flaws, bugs;
 * Not implemented the processing of test results;
-## what I learn from this experience:
+##  What I learn from this experience:
 * ADO .NET
 * Patterns: Unit of Work, Repository;
 * Working with database: TSQL constructions;
